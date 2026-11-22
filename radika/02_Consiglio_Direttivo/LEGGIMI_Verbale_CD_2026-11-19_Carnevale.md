@@ -14,13 +14,18 @@
 ## Da completare prima di firmare
 - [ ] **Controlla le date WhatsApp** scritte nel verbale: sondaggio lunedì **16/11/2026**, conferma martedì **17/11/2026**. Le ho ricavate dal calendario (giovedì = 19/11): verifica nella chat. Non serve lo screenshot, ma non cancellare i messaggi.
 - Videochiamata: confermato da Marco che le due collegate potevano seguire e intervenire. La frase resta nel verbale (serve per l'art. 8.3).
-- [ ] **Varie ed eventuali**: scrivi cosa è emerso o "nessun argomento".
+- Varie ed eventuali: scritto "nessun argomento da trattare" (se è emerso altro, aggiungilo prima di firmare).
+- Carnevale: edizione **2027**.
+- [ ] Controlla l'ortografia di **"Menefood"** (nei messaggi era scritto anche "ManeFood").
 - [ ] **Data di firma**: quella vera.
 
 ## Attenzione
 - **Nessun voto formale = nessun impegno formale.** Prima di comunicare qualcosa al Comune o agli organizzatori, conviene che il direttivo approvi con un voto (anche nel prossimo verbale) l'adesione ai gruppi appiedati e al Villaggio dei bambini, con incarico al Presidente di comunicarla.
 - **Assicurazione.** Gruppi appiedati e Villaggio dei bambini coinvolgono volontari e minori (art. 18 dello statuto): prima di partire bisogna avere la copertura.
 - **Dimissioni di Leonardo Pusateri.** Non sono in questo verbale perché non se ne è parlato. Vanno nel **prossimo** direttivo.
+
+## Bozza per il gruppo WhatsApp
+`Verbale_CD_2026-11-19_Carnevale_BOZZA.pdf` è la versione con la scritta BOZZA da mandare nel gruppo (presidente, vicepresidente, segretario, tesoriere) per le osservazioni. Il file `.docx` senza scritta è quello da firmare.
 
 ## Dopo la firma
 - [ ] Firmano Presidente e Segretario.
