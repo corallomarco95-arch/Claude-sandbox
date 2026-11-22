@@ -20,6 +20,8 @@
 - Nome del locale confermato: **Menefod**.
 - [ ] **Data di firma**: quella vera.
 
+- **Carta intestata:** il verbale è costruito sul tuo `Modello_per__verbale.docx`, quindi ha logo in alto e piè di pagina con C.F. e indirizzo (nel piè c'è l'email radika.terminiimerese@gmail.com).
+
 ## Attenzione
 - **Nessun voto formale = nessun impegno formale.** Prima di comunicare qualcosa al Comune o agli organizzatori, conviene che il direttivo approvi con un voto (anche nel prossimo verbale) l'adesione ai gruppi appiedati e al Villaggio dei bambini, con incarico al Presidente di comunicarla.
 - **Assicurazione.** Gruppi appiedati e Villaggio dei bambini coinvolgono volontari e minori (art. 18 dello statuto): prima di partire bisogna avere la copertura.
