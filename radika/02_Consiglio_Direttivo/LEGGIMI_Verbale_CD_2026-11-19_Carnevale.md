@@ -5,6 +5,7 @@
 ## Cosa ho scritto, in base alle note di Marco
 - **Cerimoniale dei Nanni:** scritto come "dato di fatto" (gestito da altri soggetti), non come decisione. Non cito nessuna famiglia: il verbale 01/26 parlava di "Famiglia La Rocca", mentre a voce hai detto "Raya". Se serve il nome, scrivi quello giusto.
 - **Gruppi appiedati:** **nessun voto formale**. Ho scritto "si registra la volontà condivisa dei presenti". Conferma che nessuno era contrario.
+- **Stand/installazione fotografica** a tema Carnevale (photo booth non permanente, per incentivare la vestizione e coinvolgere i social): scritto come discussione, senza decisioni né incarichi.
 - **Villaggio dei bambini:** proposta "in fase avanzata di definizione", da comunicare a chi cura le pratiche presso il Comune.
 - **Quorum:** 7 presenti, "maggioranza dei componenti". Vale con 8 e con 9 componenti.
 - **Luogo:** Menefod, Lungomare Cristoforo Colombo n. 8, Termini Imerese.
