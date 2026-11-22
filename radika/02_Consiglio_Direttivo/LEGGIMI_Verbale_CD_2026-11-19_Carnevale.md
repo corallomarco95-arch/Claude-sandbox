@@ -1,13 +1,13 @@
 # LEGGIMI – Verbale_CD_2026-11-19_Carnevale.docx
 
-**A cosa serve.** Verbale della riunione del Consiglio Direttivo di **giovedì 19 novembre 2026** (21:00–23:00, locale Menefood) sul Carnevale.
+**A cosa serve.** Verbale della riunione del Consiglio Direttivo di **giovedì 19 novembre 2026** (21:00–23:00, locale Menefod) sul Carnevale.
 
 ## Cosa ho scritto, in base alle note di Marco
 - **Cerimoniale dei Nanni:** scritto come "dato di fatto" (gestito da altri soggetti), non come decisione. Non cito nessuna famiglia: il verbale 01/26 parlava di "Famiglia La Rocca", mentre a voce hai detto "Raya". Se serve il nome, scrivi quello giusto.
 - **Gruppi appiedati:** **nessun voto formale**. Ho scritto "si registra la volontà condivisa dei presenti". Conferma che nessuno era contrario.
 - **Villaggio dei bambini:** proposta "in fase avanzata di definizione", da comunicare a chi cura le pratiche presso il Comune.
 - **Quorum:** 7 presenti, "maggioranza dei componenti". Vale con 8 e con 9 componenti.
-- **Luogo:** Menefood, Lungomare Cristoforo Colombo n. 8, Termini Imerese.
+- **Luogo:** Menefod, Lungomare Cristoforo Colombo n. 8, Termini Imerese.
 - **Incarichi:** nessuno assegnato; scritto che restano da sviluppare idee e attività per il Villaggio dei bambini.
 - **Numero del verbale:** lasciato fuori, come richiesto. Si assegna quando i verbali vengono trascritti nel libro (vedi sotto).
 
@@ -16,7 +16,7 @@
 - Videochiamata: confermato da Marco che le due collegate potevano seguire e intervenire. La frase resta nel verbale (serve per l'art. 8.3).
 - Varie ed eventuali: scritto "nessun argomento da trattare" (se è emerso altro, aggiungilo prima di firmare).
 - Carnevale: edizione **2027**.
-- [ ] Controlla l'ortografia di **"Menefood"** (nei messaggi era scritto anche "ManeFood").
+- Nome del locale confermato: **Menefod**.
 - [ ] **Data di firma**: quella vera.
 
 ## Attenzione
