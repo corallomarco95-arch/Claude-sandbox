@@ -7,14 +7,14 @@
 - **Gruppi appiedati:** **nessun voto formale**. Ho scritto "si registra la volontà condivisa dei presenti". Conferma che nessuno era contrario.
 - **Villaggio dei bambini:** proposta "in fase avanzata di definizione", da comunicare a chi cura le pratiche presso il Comune.
 - **Quorum:** 7 presenti, "maggioranza dei componenti". Vale con 8 e con 9 componenti.
+- **Luogo:** Menefood, Lungomare Cristoforo Colombo n. 8, Termini Imerese.
+- **Incarichi:** nessuno assegnato; scritto che restano da sviluppare idee e attività per il Villaggio dei bambini.
 - **Numero del verbale:** lasciato fuori, come richiesto. Si assegna quando i verbali vengono trascritti nel libro (vedi sotto).
 
 ## Da completare prima di firmare
-- [ ] **Indirizzo/città** del locale Menefood.
-- [ ] **Data del messaggio WhatsApp** di convocazione: la leggi dalla chat, non serve fare lo screenshot. Non cancellare però i messaggi.
+- [ ] **Controlla le date WhatsApp** scritte nel verbale: sondaggio lunedì **16/11/2026**, conferma martedì **17/11/2026**. Le ho ricavate dal calendario (giovedì = 19/11): verifica nella chat. Non serve lo screenshot, ma non cancellare i messaggi.
 - [ ] Frase sulla **videochiamata**: tienila solo se è vero che tutti potevano seguire e intervenire.
-- [ ] **Incarichi** per gruppi appiedati e Villaggio dei bambini (chi si occupa di cosa), se sono stati assegnati.
-- [ ] **Varie ed eventuali.**
+- [ ] **Varie ed eventuali**: scrivi cosa è emerso o "nessun argomento".
 - [ ] **Data di firma**: quella vera.
 
 ## Attenzione
