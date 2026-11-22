@@ -13,7 +13,7 @@
 
 ## Da completare prima di firmare
 - [ ] **Controlla le date WhatsApp** scritte nel verbale: sondaggio lunedì **16/11/2026**, conferma martedì **17/11/2026**. Le ho ricavate dal calendario (giovedì = 19/11): verifica nella chat. Non serve lo screenshot, ma non cancellare i messaggi.
-- [ ] Frase sulla **videochiamata**: tienila solo se è vero che tutti potevano seguire e intervenire.
+- Videochiamata: confermato da Marco che le due collegate potevano seguire e intervenire. La frase resta nel verbale (serve per l'art. 8.3).
 - [ ] **Varie ed eventuali**: scrivi cosa è emerso o "nessun argomento".
 - [ ] **Data di firma**: quella vera.
 
