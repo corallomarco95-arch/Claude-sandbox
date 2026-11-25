@@ -20,3 +20,6 @@
 ## Attenzione
 - Questo verbale è per una riunione futura e vera. Non va datato prima della riunione.
 - I fatti passati (Carnevale 2026, dimissioni) sono scritti come "presa d'atto", non come decisioni di allora.
+
+## Nel documento
+I campi mancanti sono evidenziati in giallo e in fondo c'è un riquadro "Da vedere": va tolto prima di firmare o inviare. Elenco riassuntivo in `../00_DA_VEDERE_E_AGGIUNGERE.md`.

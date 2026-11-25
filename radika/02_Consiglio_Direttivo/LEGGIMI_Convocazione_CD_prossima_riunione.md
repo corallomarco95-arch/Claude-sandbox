@@ -19,3 +19,6 @@
 - Nell'elenco dei destinatari **non c'è Leonardo**, perché si è dimesso. Da chiedere a Giuseppe se va invitato finché il direttivo non ha preso atto delle dimissioni.
 - Prima della riunione prepara: rendiconto del Carnevale dal conto BCC (con la Tesoriera), elenco dei versamenti, domande di ammissione del gruppo esteso.
 - Questa convocazione è per una riunione **futura e vera**: la data è quella reale della riunione.
+
+## Nel documento
+I campi mancanti sono evidenziati in giallo e in fondo c'è un riquadro "Da vedere": va tolto prima di firmare o inviare. Elenco riassuntivo in `../00_DA_VEDERE_E_AGGIUNGERE.md`.

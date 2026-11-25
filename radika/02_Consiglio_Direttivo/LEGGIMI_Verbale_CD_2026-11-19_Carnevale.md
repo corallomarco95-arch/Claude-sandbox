@@ -33,3 +33,6 @@
 ## Dopo la firma
 - [ ] Firmano Presidente e Segretario.
 - [ ] Inserisci il verbale nel **libro dei verbali del CD** (art. 15) e assegna lì il numero progressivo.
+
+## Nel documento
+I campi mancanti sono evidenziati in giallo e in fondo c'è un riquadro "Da vedere": va tolto prima di firmare o inviare. Elenco riassuntivo in `../00_DA_VEDERE_E_AGGIUNGERE.md`.
