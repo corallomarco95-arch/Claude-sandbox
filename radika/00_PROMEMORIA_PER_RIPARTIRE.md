@@ -29,3 +29,27 @@ Date degli eventi, estratto conto BCC, eventuale lettera del Comune, elenco del 
 ## Regole che ho concordato con l'assistente
 - Le date sui verbali le compila Marco. L'assistente non scrive documenti che fingano di essere stati redatti in passato.
 - Il libro soci con codici fiscali e nascite non va su GitHub: resta in un file privato.
+
+## Appunti di Marco (da lui scritti, riportati fedelmente)
+**Da fare**
+- Convocazione del direttivo pre-Carnevale.
+- Verbale direttivo pre-Carnevale, con proposte e affidamento da parte del Comune. Idem per eventuali fondi ricevuti.
+- Convocazione e verbale direttivo post-Carnevale.
+- Verificare quando abbiamo fatto associare tutto il gruppo esteso.
+- Convocazione direttivo per dimissioni di Luca (Leonardo); verbale in cui si prende atto delle sue dimissioni e si nomina un nuovo componente.
+- Chiamata con Giuseppe (amico).
+
+**Informazioni da capire**
+- Quante assemblee bisogna fare in un anno con tutti i soci. (Risposta dallo statuto: almeno una entro il 30 aprile; altre se il direttivo lo ritiene necessario o su richiesta motivata di un decimo dei soci. Direttivo: almeno una volta l'anno, per il bilancio.)
+- Quali decisioni sono state prese.
+- In ordine cronologico, quante proposte e riunioni effettuate: fare uno schemino. Dalla proposta di organizzare il Carnevale / Cerimoniale, ricerca sponsor, compatibilità degli eventi e possibilità di raggrupparli.
+
+## Risposte di Marco alle domande di chiarimento
+- "Pre Carnevale" = convocazione e verbale prima del Carnevale.
+- Affidamento del Comune: forse la gestione dei Nanni, forse un contributo (non è sicuro).
+- Fondi: sponsor cercati da privati; probabilmente ricevuti anche fondi comunali. I soldi sono passati dal conto dell'associazione (BCC): il rendiconto si ricostruisce dall'estratto conto.
+- Gruppo esteso: damigelle 2026 ed ex damigelle 2025 che a fine Carnevale hanno deciso di restare nell'associazione. Da capire quote e sottoscrizione (non ricorda). Se minorenni: firma del genitore.
+- Nuovo consigliere al posto di Leonardo: c'è già una persona in mente. Attenzione: lo statuto non prevede la nomina da parte del direttivo (serve l'assemblea): da chiedere a Giuseppe.
+- Raggruppare gli eventi passati in verbali unici in base alla vicinanza e alla compatibilità, non uno per tutto e non uno per ogni evento.
+- Giuseppe: amico importante che aiuta, ma non fa parte dell'associazione.
+- Le date le compila Marco: l'assistente lascia i campi vuoti e mantiene la formula "redatto in data odierna" nei verbali su fatti passati.
