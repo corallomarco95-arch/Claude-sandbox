@@ -45,7 +45,7 @@ CONCRETE_RE = re.compile(r"\$\s?\d|\b\d[\d,.]*\b|(?<!^)\b[A-ZÀ-ÖØ-Þ][a-zß-�
 ASKS = [
     (re.compile(r"(?i)\bcomment (?:the word |\")?[A-Z0-9]{2,}\b"), "comment a keyword"),
     (re.compile(r"(?i)\bcommenta(?: con)?(?: la parola)? \"?[A-Z0-9]{2,}\b"), "commenta una parola chiave"),
-    (re.compile(r"(?i)\b(?:scrivimi|mandami un messaggio|scrivi in dm)\b"), "DM"),
+    (re.compile(r"(?i)\b(?:scrivimi(?! nei commenti)|mandami un messaggio|scrivi in dm)\b"), "DM"),
     (re.compile(r"(?i)\b(?:salva(?:lo|la)?|condividi(?:lo|la)?|inoltra(?:lo|la)?)\b"), "salva o condividi"),
     (re.compile(r"(?i)\b(?:seguimi|segui(?: il profilo)?|link in bio)\b"), "segui o link in bio"),
     (re.compile(r"(?i)\b(?:dimmi|scrivimi nei commenti|cosa ne pensi|quale)\b"), "domanda"),
