@@ -16,7 +16,7 @@ Le date le scrivi tu, sempre quelle vere.
 [ ] Assemblea per il bilancio 2026, entro il 30 aprile 2027 (riunione 5).
 
 
-2) RIUNIONI. Due cartelle: 2_RIUNIONI (la prima sistemazione, lasciata com'è) e 2_RIUNIONI_NUOVA (la sequenza nuova, con tutte le informazioni aggiunte: 01 verbale 5 febbraio firmato, 02 del 7 febbraio, 03 del 13 febbraio, 04 del 2 marzo, 05 dimissioni, 06 domande di nuovi soci, 07 ammissione dei nuovi soci, 08 del 19 novembre, 09 assemblea). Le date delle bozze nuove vanno confermate: valgono solo se la riunione si tiene davvero in quel giorno.
+2) RIUNIONI. Due cartelle: 2_RIUNIONI (la prima sistemazione, lasciata com'è) e 2_RIUNIONI_NUOVA (la sequenza nuova, con tutte le informazioni aggiunte: 01 verbale 5 febbraio firmato e bozza del 4, 02 del 7 febbraio, 03 del 13 febbraio, 04 del 2 marzo (bilancio e data dell'assemblea), 05 metà marzo (apertura adesioni nuovi soci), 06 dimissioni (dopo il 28 maggio), 07 ricezione delle domande dei nuovi soci, 08 ammissione dei nuovi soci, 09 del 19 novembre, 10 assemblea 2027). Le date delle bozze nuove vanno confermate: valgono solo se la riunione si tiene davvero in quel giorno.
 --------------------------------------------
 In ogni riunione: 1_Convocazione, 2_Foglio_recapito, 3_Verbale.
 
@@ -43,7 +43,7 @@ VERBALE DEL 13 FEBBRAIO 2026 (appunti, bozza ancora da fare; la data va conferma
 - Pagina Instagram dell'associazione Radika: nel verbale del 13 si prende atto della sua realizzazione effettiva (la volontà di farla è nel primo verbale). DA VERIFICARE: nome della pagina e data di pubblicazione.
 - Da chiedere a Giuseppe: come registrare e documentare gli sponsor pagati in contanti.
 
-VERBALE DEL 2 MARZO 2026 – post-Carnevale (bozza fatta; la data deve essere quella della riunione vera)
+VERBALE DEL 2 MARZO 2026 – post-Carnevale (bozza fatta; la data deve essere quella della riunione vera). Assemblea fissata 20 giorni dopo, il 22 marzo 2026 (domenica), per approvare il bilancio del Carnevale; da chiedere a Giuseppe se è prima o seconda convocazione.
 - Punti: riconsegna delle auto noleggiate; bilancio del Carnevale (entrate e uscite).
 - Servono: documenti del noleggio (data di riconsegna, costi extra), estratto conto BCC, fatture, ricevute, nota di cassa per i contanti.
 
@@ -64,7 +64,7 @@ RIUNIONE 3 – Durante i giorni di Carnevale 2026 (riunione vera, data da defini
 RIUNIONE 4 – Prossima riunione (data da definire)
 - Punti: dimissioni di Leonardo Pusateri; quota 2026 e 2027; ammissione di nuovi soci; rendiconto del Carnevale 2026; gruppi appiedati e Villaggio dei bambini (voto formale); correzione dei due errori del 01/26; varie.
 - Da decidere: importo della quota; termine di pagamento 2026.
-- Da raccogliere: data e mezzo delle dimissioni (PDF); nomi dei nuovi soci; rendiconto dal conto BCC.
+- Dimissioni: lettera del 28/05/2026, con effetto immediato; resta socio. (Il PDF contiene la carta d'identità: non condividerlo.) Da raccogliere: nomi dei nuovi soci; rendiconto dal conto BCC.
 - Il nuovo consigliere al posto di Leonardo: lo statuto non prevede la nomina da parte del direttivo (art. 10.2 e 10.4); serve l'assemblea. Da chiedere a Giuseppe.
 
 RIUNIONE 5 – 19 novembre 2026 (bozza, Carnevale 2027)
@@ -124,7 +124,7 @@ RIUNIONE 6 – Assemblea per il bilancio 2026 (aprile 2027)
 12-13 febbraio 2026 – Partita IVA e PEC
 [ ] 2026 – Carnevale 2026 (contributo, sponsor, damigelle, soldi sul conto)
 [ ] 2026 – Riunione del direttivo durante i giorni di Carnevale
-[ ] 2026 – Dimissioni di Leonardo Pusateri
+28 maggio 2026 – Dimissioni di Leonardo Pusateri dalla carica di consigliere (effetto immediato; resta socio, quota già versata)
 16-17 novembre 2026 – Sondaggio e conferma su WhatsApp
 19 novembre 2026 – Direttivo (Carnevale 2027)
 31 dicembre 2026 – Quota 2027 deliberata
