@@ -16,13 +16,36 @@ Le date le scrivi tu, sempre quelle vere.
 [ ] Assemblea per il bilancio 2026, entro il 30 aprile 2027 (riunione 5).
 
 
-2) RIUNIONI (cartella 2_RIUNIONI, in ordine)
+2) RIUNIONI. Due cartelle: 2_RIUNIONI (la prima sistemazione, lasciata com'è) e 2_RIUNIONI_NUOVA (la sequenza nuova, con tutte le informazioni aggiunte: 01 verbale 5 febbraio firmato, 02 del 7 febbraio, 03 del 13 febbraio, 04 del 2 marzo, 05 dimissioni, 06 domande di nuovi soci, 07 ammissione dei nuovi soci, 08 del 19 novembre, 09 assemblea). Le date delle bozze nuove vanno confermate: valgono solo se la riunione si tiene davvero in quel giorno.
 --------------------------------------------
 In ogni riunione: 1_Convocazione, 2_Foglio_recapito, 3_Verbale.
 
 RIUNIONE 1 – 5 febbraio 2026 (verbale 01/26, già firmato)
 - Due errori da correggere con una riga nel prossimo verbale: anno 2025 al posto di 2026; art. 6 al posto dell'art. 10 comma 8.
 - Il verbale va inserito nel libro verbali.
+- IDEA DI MARCO (da verificare): aggiungere al primo verbale anche questi argomenti:
+  * ricerca degli sponsor;
+  * richiesta al Comune dei fondi e contributo ricevuto (DA VERIFICARE: richiesto o già ricevuto? quando?);
+  * ricerca e noleggio dell'auto;
+  * discussione su come allestire, confetti e simili.
+- ATTENZIONE: il verbale 01/26 è già firmato. Modificarlo dopo la firma non è corretto (sarebbe un documento diverso da quello firmato). Strada pulita: gli stessi argomenti vanno nel verbale della riunione 2 (pre-Carnevale), che li contiene già (sponsor, fondi del Comune, noleggio auto, confetti e allestimenti). Se si vuole davvero toccare il 01/26: da chiedere a Giuseppe.
+
+- DA RICORDARE (richiesta di Marco): nel primo verbale (bozza del 4 febbraio) aggiungere il punto sulla gestione e la realizzazione dei coppetti dei confetti. ANCORA DA FARE.
+- Contributo del Comune nel primo verbale (punto 4 della bozza): il punto resta. Da capire se inserirlo e con quale data: DA CHIEDERE A CUMBO O A DI GESÙ. Il contributo risulta ricevuto il 20 febbraio 2026: data dopo il 4 e il 13 febbraio, quindi l'incasso va nel verbale del 2 marzo; nei verbali precedenti solo la richiesta e l'eventuale riscontro. Importo e dettagli da chiedere.
+- Data del primo verbale: ufficiale il 4 febbraio 2026 (la modifica poi Marco). Il verbale firmato dice 5 febbraio: differenza da chiarire.
+
+VERBALE DEL 13 FEBBRAIO 2026 (appunti, bozza ancora da fare; la data va confermata, deve essere il giorno in cui la riunione si è tenuta davvero)
+- Contributo del Comune: richiesta di contributo fatta al Comune e riscontro positivo ricevuto. DA VERIFICARE (da sottolineare in giallo): quando è stato chiesto, importo, se c'è un documento o una risposta scritta del Comune.
+- Sponsor: individuati degli sponsor. Alla data della riunione alcuni hanno già pagato, altri no. Nel verbale vanno solo quelli già incassati a quella data, con importo e data; gli altri nel verbale successivo (regola già decisa). DA VERIFICARE le date di ogni incasso.
+- Distinguere per ogni sponsor come ha pagato: bonifico (risulta dall'estratto conto BCC) oppure contanti (serve una ricevuta o una nota di cassa firmata). Per ognuno annotare se c'è fattura.
+- Attenzione (deduzione mia, da verificare): la partita IVA risulta dai documenti del 12-13 febbraio 2026; prima di quella data l'associazione non poteva emettere fatture. Controllare le date delle fatture.
+- Canzone: nel verbale del 13 si riporta la pubblicazione e la realizzazione effettiva della canzone che accompagna le giornate del Cerimoniale (l'ideazione è nel primo verbale).
+- Pagina Instagram dell'associazione Radika: nel verbale del 13 si prende atto della sua realizzazione effettiva (la volontà di farla è nel primo verbale). DA VERIFICARE: nome della pagina e data di pubblicazione.
+- Da chiedere a Giuseppe: come registrare e documentare gli sponsor pagati in contanti.
+
+VERBALE DEL 2 MARZO 2026 – post-Carnevale (bozza fatta; la data deve essere quella della riunione vera)
+- Punti: riconsegna delle auto noleggiate; bilancio del Carnevale (entrate e uscite).
+- Servono: documenti del noleggio (data di riconsegna, costi extra), estratto conto BCC, fatture, ricevute, nota di cassa per i contanti.
 
 RIUNIONE 2 – Pre-Carnevale 2026 (data da definire, riunione futura)
 - Punti: proposte e affidamento del Comune; Cerimoniale dei Nanni; sponsor; fondi del Comune (ricevuti o richiesti); ingresso delle damigelle; noleggio dell'auto; confetti e allestimenti; calendario delle uscite; varie.
