@@ -17,6 +17,9 @@ Decisioni già prese (non rimetterle in discussione senza fatti nuovi):
 
 File: `calendario.scad` (sorgente parametrico), `unisci.py` (genera `base.stl` velocemente con manifold3d), STL pronti, `README.md` con le impostazioni di Bambu Studio.
 
+## Prossimo passo
+Stampare `calendario-perpetuo/prova.stl` (un solo colore, PLA, profilo 0,20 mm standard, 2 pareti, riempimento 10%, senza supporti). Poi Marco dice quale anello entra giusto (1, 2 o 3 tacche) e si passa alla stampa completa: `base.stl` + `testo.stl` come un solo oggetto con due parti (grigio + bianco), più `anelli.stl` in bianco.
+
 ## Stampa automatica (`stampante/`)
 **Autorizzazione permanente di Marco:** quando chiede di stampare qualcosa, prepara e invia la stampa alla P2S senza chiedere altro, con **un'unica eccezione**: se nel messaggio non ha detto che il piatto è libero, chiedi solo "Piatto libero?" e invia appena risponde sì. Una stampa su un piatto occupato rovina la stampante.
 
