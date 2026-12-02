@@ -2,7 +2,7 @@
 
 ![anteprima](vista_alto.png)
 
-Piastra 203 × 193 mm, 50 pioli Ø17 × 6 mm con raccordo concavo (R 3,2) verso la piastra e spigolo alto arrotondato (R 1), 3 anelli mobili che si appoggiano sul raccordo. Giorni e mesi in italiano, settimana da lunedì. Font: Outfit (sans geometrico).
+Piastra 203 × 193 mm, 50 pioli Ø17 × 6 mm con raccordo concavo (R 3,2) verso la piastra e spigolo alto arrotondato (R 0,6), 3 anelli mobili che si appoggiano sul raccordo. Giorni e mesi in italiano, settimana da lunedì. Font: Lexend SemiBold (sans, pensato per la leggibilità).
 
 ![dettaglio](dettaglio.png)
 

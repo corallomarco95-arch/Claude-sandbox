@@ -13,7 +13,7 @@ use <font/Manrope-700.ttf>
 use <font/SpaceGrotesk-600.ttf>
 use <font/DMSans-700.ttf>
 use <font/Montserrat-600.ttf>
-use <font/Lexend-500.ttf>
+use <font/Lexend-600.ttf>
 
 parte = "anteprima"; // anteprima | base | testo | anelli | prova
 
@@ -22,14 +22,14 @@ passo        = 24;    // distanza tra centri dei pioli
 piolo_d      = 17;    // diametro piolo
 piolo_h      = 6;     // altezza piolo sopra la piastra
 raccordo     = 3.2;   // raggio dello smusso concavo che scende verso la piastra
-bordo_sup    = 1.0;   // raggio di arrotondamento dello spigolo in alto
+bordo_sup    = 0.6;   // raggio di arrotondamento dello spigolo in alto
 piastra_h    = 2.4;   // spessore piastra (12 layer da 0.2)
 margine      = 9;     // bordo attorno ai pioli
 stacco       = 7;     // spazio extra tra le sezioni (settimana/giorni/mesi)
 raggio_ang   = 5;     // raggio angoli piastra
 testo_h      = 0.6;   // rilievo scritte (3 layer da 0.2)
-font         = "Outfit";   // alternative: vedi font_lista e campionario.png
-font_parole  = 4.8;   // corpo per "lun", "gen"...
+font         = "Lexend";     // alternative: vedi font_lista e campionario.png
+font_parole  = 4.5;   // corpo per "lun", "gen"...
 font_numeri  = 6.6;   // corpo per i numeri
 
 gioco        = 0.3;   // gioco radiale anello/piolo
@@ -105,7 +105,7 @@ module base() {
 
 module etichetta(s, numero) {
   linear_extrude(testo_h)
-    text(s, size = numero ? font_numeri : font_parole, font=font,
+    text(s, size = numero ? font_numeri : font_parole, font=font, $fn=16,
          halign="center", valign="center");
 }
 
