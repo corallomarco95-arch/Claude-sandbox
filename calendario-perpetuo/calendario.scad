@@ -7,18 +7,28 @@
 //   openscad -D 'parte="anelli"' -o anelli.stl calendario.scad
 //   openscad -D 'parte="prova"'  -o prova_gioco.stl calendario.scad
 
+use <font/Poppins-SemiBold.ttf>
+use <font/Outfit-600.ttf>
+use <font/Manrope-700.ttf>
+use <font/SpaceGrotesk-600.ttf>
+use <font/DMSans-700.ttf>
+use <font/Montserrat-600.ttf>
+use <font/Lexend-500.ttf>
+
 parte = "anteprima"; // anteprima | base | testo | anelli | prova
 
 /* ---------- Parametri ---------- */
 passo        = 24;    // distanza tra centri dei pioli
 piolo_d      = 17;    // diametro piolo
 piolo_h      = 6;     // altezza piolo sopra la piastra
+raccordo     = 3.2;   // raggio dello smusso concavo che scende verso la piastra
+bordo_sup    = 1.0;   // raggio di arrotondamento dello spigolo in alto
 piastra_h    = 2.4;   // spessore piastra (12 layer da 0.2)
 margine      = 9;     // bordo attorno ai pioli
 stacco       = 7;     // spazio extra tra le sezioni (settimana/giorni/mesi)
 raggio_ang   = 5;     // raggio angoli piastra
 testo_h      = 0.6;   // rilievo scritte (3 layer da 0.2)
-font         = "DejaVu Serif:style=Bold";
+font         = "Outfit";   // alternative: vedi font_lista e campionario.png
 font_parole  = 4.8;   // corpo per "lun", "gen"...
 font_numeri  = 6.6;   // corpo per i numeri
 
@@ -70,9 +80,23 @@ module piastra() {
   }
 }
 
+// Profilo del piolo: raccordo concavo alla base, fusto dritto, spigolo alto arrotondato
+function arco(c, r, a0, a1, n=16) = [for (i=[0:n]) c + r*[cos(a0+(a1-a0)*i/n), sin(a0+(a1-a0)*i/n)]];
+
 module piolo() {
-  cylinder(d=piolo_d, h=piastra_h+piolo_h);
+  r = piolo_d/2;
+  translate([0,0,piastra_h-0.01])
+    rotate_extrude($fn=96)
+      polygon(concat(
+        [[0,0]],
+        arco([r+raccordo, raccordo], raccordo, 270, 180),
+        arco([r-bordo_sup, piolo_h-bordo_sup], bordo_sup, 0, 90),
+        [[0,piolo_h]]
+      ));
 }
+
+// quota a cui l'anello si appoggia sul raccordo
+quota_anello = raccordo - sqrt(raccordo*raccordo - (raccordo-gioco)*(raccordo-gioco));
 
 module base() {
   piastra();
@@ -119,17 +143,40 @@ module prova() {
   }
 }
 
+// Confronto font: ogni riga un font, stessi pioli
+font_lista = ["Inter:style=SemiBold","Poppins:style=SemiBold","Outfit","Manrope",
+              "Space Grotesk","DM Sans","Montserrat","Lexend"];
+function split_nome(s, i=0) = (i>=len(s) || s[i]==":") ? "" : str(s[i], split_nome(s, i+1));
+module campionario() {
+  campioni = [["mer",false],["17",true],["28",true],["giu",false],["dom",false],["ago",false]];
+  for (j=[0:len(font_lista)-1]) translate([0,-j*passo,0]) {
+    color("black") translate([-passo*0.7,0,0]) linear_extrude(0.1)
+      text(str(j+1, ". ", split_nome(font_lista[j])), size=3.2, font="Inter:style=SemiBold", halign="right", valign="center");
+    for (i=[0:len(campioni)-1]) translate([i*passo,0,0]) {
+      color("#8a8d91") cylinder(d=piolo_d, h=0.1);
+      color("white") translate([0,0,0.1]) linear_extrude(0.1)
+        text(campioni[i][0], size = campioni[i][1] ? font_numeri : font_parole,
+             font=font_lista[j], halign="center", valign="center");
+    }
+  }
+}
+
 /* ---------- Selezione ---------- */
 if (parte=="base")   base();
 if (parte=="testo")  testo();
 if (parte=="anelli") anelli();
 if (parte=="prova")  prova();
+if (parte=="campionario") campionario();
+// parti di servizio per l'unione veloce esterna (unisci.py)
+if (parte=="piastra") piastra();
+if (parte=="piolo1")  piolo();
+if (parte=="posizioni") for (p=pioli) echo(POS=pos(p[0],p[1]));
 if (parte=="anteprima") {
   color("#8a8d91") base();
   color("white") testo();
   // anelli posizionati su: mercoledì, 17, giugno
   color("white") for (p=[[2,0],[0,3],[5,5]])
-    translate([pos(p[0],p[1])[0], pos(p[0],p[1])[1], piastra_h]) anello();
+    translate([pos(p[0],p[1])[0], pos(p[0],p[1])[1], piastra_h+quota_anello]) anello();
 }
 
 echo(str("Ingombro piastra: ", larg, " x ", alt, " mm"));
