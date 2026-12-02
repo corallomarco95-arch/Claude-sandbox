@@ -1,0 +1,7 @@
+{
+  "ip": "192.168.1.XXX",
+  "seriale": "NUMERO_DI_SERIE_STAMPANTE",
+  "codice_accesso": "CODICE_LAN_8_CIFRE",
+  "ams_mappa_predefinita": [0, 1],
+  "_note": "Copia questo file in config.json (escluso da git). IP, seriale e codice di accesso si leggono sullo schermo della P2S in Impostazioni > Rete / LAN. ams_mappa_predefinita: slot AMS (da 0) per filamento 1, 2... del file; [0,1] = grigio nello slot 1, bianco nello slot 2."
+}

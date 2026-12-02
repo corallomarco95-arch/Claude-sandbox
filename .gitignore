@@ -1,0 +1,4 @@
+stampante/config.json
+da_stampare/*.gcode.3mf
+__pycache__/
+*.zip
