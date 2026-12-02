@@ -1,0 +1,135 @@
+// Calendario perpetuo a pioli — versione italiana
+// Stampa: base grigia + testo bianco in rilievo (un solo cambio colore)
+//
+// Esporta una parte alla volta:
+//   openscad -D 'parte="base"'   -o base.stl   calendario.scad
+//   openscad -D 'parte="testo"'  -o testo.stl  calendario.scad
+//   openscad -D 'parte="anelli"' -o anelli.stl calendario.scad
+//   openscad -D 'parte="prova"'  -o prova_gioco.stl calendario.scad
+
+parte = "anteprima"; // anteprima | base | testo | anelli | prova
+
+/* ---------- Parametri ---------- */
+passo        = 24;    // distanza tra centri dei pioli
+piolo_d      = 17;    // diametro piolo
+piolo_h      = 6;     // altezza piolo sopra la piastra
+piastra_h    = 2.4;   // spessore piastra (12 layer da 0.2)
+margine      = 9;     // bordo attorno ai pioli
+stacco       = 7;     // spazio extra tra le sezioni (settimana/giorni/mesi)
+raggio_ang   = 5;     // raggio angoli piastra
+testo_h      = 0.6;   // rilievo scritte (3 layer da 0.2)
+font         = "DejaVu Serif:style=Bold";
+font_parole  = 4.8;   // corpo per "lun", "gen"...
+font_numeri  = 6.6;   // corpo per i numeri
+
+gioco        = 0.3;   // gioco radiale anello/piolo
+anello_est   = 22;    // diametro esterno anello
+anello_h     = 2.4;   // altezza anello
+
+foro_d       = 4.2;   // fori per appendere (viti/chiodi)
+
+$fn = 64;
+
+/* ---------- Contenuti ---------- */
+giorni_sett = ["lun","mar","mer","gio","ven","sab","dom"];
+mesi        = ["gen","feb","mar","apr","mag","giu","lug","ago",
+               "set","ott","nov","dic"];
+
+// Elenco pioli: [colonna, riga, etichetta, è_numero]
+// riga 0 = settimana, 1-4 = giorni, 5-6 = mesi
+function sezione_y(r) = r*passo + (r>=1 ? stacco : 0) + (r>=5 ? stacco : 0);
+
+pioli = concat(
+  [for (i=[0:6])  [i, 0, giorni_sett[i], false]],
+  [for (n=[1:31]) [(n-1)%8, 1+floor((n-1)/8), str(n), true]],
+  [for (i=[0:11]) [i%8, 5+floor(i/8), mesi[i], false]]
+);
+
+righe   = 7;
+colonne = 8;
+larg = (colonne-1)*passo + piolo_d + 2*margine;
+alt  = sezione_y(righe-1) + piolo_d + 2*margine;
+
+// origine: angolo in alto a sinistra della piastra; y verso il basso → la invertiamo
+function pos(c,r) = [margine + piolo_d/2 + c*passo,
+                     alt - (margine + piolo_d/2 + sezione_y(r))];
+
+/* ---------- Moduli ---------- */
+module piastra() {
+  difference() {
+    // smusso 0.4 sul fondo contro la "zampa d'elefante"
+    hull() {
+      for (x=[raggio_ang, larg-raggio_ang], y=[raggio_ang, alt-raggio_ang]) {
+        translate([x,y,0.4]) cylinder(r=raggio_ang, h=piastra_h-0.4);
+        translate([x,y,0])   cylinder(r=raggio_ang-0.4, h=0.4);
+      }
+    }
+    // due fori negli angoli in alto per appendere
+    for (x=[margine*0.6, larg-margine*0.6])
+      translate([x, alt-margine*0.6, -1]) cylinder(d=foro_d, h=piastra_h+2, $fn=32);
+  }
+}
+
+module piolo() {
+  cylinder(d=piolo_d, h=piastra_h+piolo_h);
+}
+
+module base() {
+  piastra();
+  for (p=pioli) translate(pos(p[0],p[1])) piolo();
+}
+
+module etichetta(s, numero) {
+  linear_extrude(testo_h)
+    text(s, size = numero ? font_numeri : font_parole, font=font,
+         halign="center", valign="center");
+}
+
+module testo() {
+  for (p=pioli)
+    translate([pos(p[0],p[1])[0], pos(p[0],p[1])[1], piastra_h+piolo_h])
+      etichetta(p[2], p[3]);
+}
+
+module anello(g=gioco) {
+  difference() {
+    cylinder(d=anello_est, h=anello_h);
+    translate([0,0,-1]) cylinder(d=piolo_d+2*g, h=anello_h+2);
+    // svasatura interna: entra meglio e annulla la zampa d'elefante
+    translate([0,0,-0.01]) cylinder(d1=piolo_d+2*g+0.8, d2=piolo_d+2*g, h=0.4);
+  }
+}
+
+module anelli() {
+  for (i=[0:2]) translate([i*(anello_est+4), 0, 0]) anello();
+}
+
+// Pezzo di prova: 1 piolo + 3 anelli con gioco 0.2 / 0.3 / 0.4 (incisi 1, 2, 3 tacche)
+module prova() {
+  difference() {
+    translate([-14,-14,0]) cube([28,28,piastra_h]);
+  }
+  translate([0,0,0]) piolo();
+  for (i=[0:2]) {
+    g = [0.2,0.3,0.4][i];
+    translate([30 + i*(anello_est+4), 0, 0]) difference() {
+      anello(g);
+      for (k=[0:i]) rotate(k*12) translate([anello_est/2-0.5,0,anello_h-0.4]) cube([2,0.8,1], center=true);
+    }
+  }
+}
+
+/* ---------- Selezione ---------- */
+if (parte=="base")   base();
+if (parte=="testo")  testo();
+if (parte=="anelli") anelli();
+if (parte=="prova")  prova();
+if (parte=="anteprima") {
+  color("#8a8d91") base();
+  color("white") testo();
+  // anelli posizionati su: mercoledì, 17, giugno
+  color("white") for (p=[[2,0],[0,3],[5,5]])
+    translate([pos(p[0],p[1])[0], pos(p[0],p[1])[1], piastra_h]) anello();
+}
+
+echo(str("Ingombro piastra: ", larg, " x ", alt, " mm"));
