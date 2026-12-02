@@ -115,13 +115,23 @@ module testo() {
       etichetta(p[2], p[3]);
 }
 
+// Anello: profilo arrotondato in alto (dentro e fuori), smussi sotto
+// contro la zampa d'elefante. Sezione larga ~2,2 mm.
+anello_raggio = 0.8;  // arrotondamento spigoli superiori
+anello_smusso = 0.4;  // smusso spigoli inferiori
+
 module anello(g=gioco) {
-  difference() {
-    cylinder(d=anello_est, h=anello_h);
-    translate([0,0,-1]) cylinder(d=piolo_d+2*g, h=anello_h+2);
-    // svasatura interna: entra meglio e annulla la zampa d'elefante
-    translate([0,0,-0.01]) cylinder(d1=piolo_d+2*g+0.8, d2=piolo_d+2*g, h=0.4);
-  }
+  ri = piolo_d/2 + g;
+  ro = anello_est/2;
+  rr = anello_raggio;
+  sm = anello_smusso;
+  rotate_extrude($fn=96)
+    polygon(concat(
+      [[ri+sm, 0], [ro-sm, 0], [ro, sm]],
+      arco([ro-rr, anello_h-rr], rr, 0, 90, 12),
+      arco([ri+rr, anello_h-rr], rr, 90, 180, 12),
+      [[ri, sm]]
+    ));
 }
 
 module anelli() {
