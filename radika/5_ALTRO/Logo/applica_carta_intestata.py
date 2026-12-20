@@ -47,8 +47,8 @@ def normalize_verbale(d,title_before=6):
             pf.space_after=Pt(14); pf.line_spacing=1.15; p.alignment=_AL.LEFT
         elif t=='ORDINE DEL GIORNO:':
             pf.space_after=Pt(4); pf.line_spacing=1.0; p.alignment=_AL.LEFT
-        elif re.match(r'^\d+\)\s\s',p.text) and p.runs and all(r.bold for r in p.runs):
-            m=re.match(r'^(\d+\))\s\s',p.runs[0].text)
+        elif re.match(r'^\d+\)(\s\s|\t)',p.text) and p.runs and all(r.bold for r in p.runs):
+            m=re.match(r'^(\d+\))(\s\s)',p.runs[0].text)
             if m: p.runs[0].text=m.group(1)+'\t'+p.runs[0].text[m.end():]
             p.alignment=_AL.LEFT; pf.left_indent=_Cm(1.5); pf.first_line_indent=_Cm(-1.0)
             pf.space_before=Pt(0); pf.space_after=Pt(3); pf.line_spacing=1.0
@@ -61,6 +61,10 @@ def normalize_verbale(d,title_before=6):
             pass
         else:
             p.alignment=_AL.JUSTIFY; pf.space_before=Pt(0); pf.space_after=Pt(8); pf.line_spacing=1.15
+    items=[p for p in d.paragraphs if re.match(r'^\d+\)\t',p.text)]
+    for p in items:
+        nxt=p._p.getnext()
+        if nxt is None or not re.match(r'^\d+\)\t',''.join(nxt.itertext())): p.paragraph_format.space_after=Pt(14)
     # elimina paragrafi vuoti
     for p in d.paragraphs:
         if p.text=='' and not p.runs: p._p.getparent().remove(p._p)
