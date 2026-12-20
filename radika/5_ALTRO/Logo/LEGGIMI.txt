@@ -15,3 +15,4 @@ REGOLE PER I VERBALI (decise da Marco il 20 dicembre 2026)
 3. I punti rimasti aperti nel verbale precedente vengono riproposti sempre per primi nel verbale successivo.
 4. Punti simili: unificare e argomentare. Punti troppo brevi: argomentarli (senza inventare fatti).
 5. Prima di modificare un testo: mostrare a Marco la proposta; scrivere solo dopo il via.
+6. Dopo aver sistemato un verbale si crea la sua convocazione (stessa cartella), con la stessa impostazione della 01 e l'ordine del giorno identico a quello del verbale. Numero convocazione = numero del verbale; la data di invio la decide Marco (in giallo finché non la dà).
