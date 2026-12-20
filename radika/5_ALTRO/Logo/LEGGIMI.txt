@@ -2,11 +2,11 @@ CARTA INTESTATA RADIKA (decisa il 20 dicembre 2026)
 - Logo in alto a destra, larghezza 3 cm, senza linea sotto.
 - Filigrana: arco del logo chiarissimo, in basso a destra, dietro il testo.
 - Colori: blu notte #1C2470 (tratti e piè di pagina), azzurro-viola #6F82FA (accenti).
-- Font del testo: Times New Roman 12; titolo in grassetto 14.
+- Font del testo: Calibri 12; titolo in grassetto 14.
 - Si applica a tutte le convocazioni, ai verbali e ai modelli, man mano che li modifichiamo.
 - applica_carta_intestata.py: funzione letterhead(documento) che mette logo, filigrana e piè di pagina blu.
 - Piè di pagina, email: fino al 12 febbraio 2026 solo la gmail (radika.terminiimerese@gmail.com). Dai documenti del 13 febbraio 2026 in poi scrivere ENTRAMBE: PEC associazioneradika@pec.it (attiva dal 13 febbraio 2026) e la gmail, una per riga. Decisione di Marco, 20 dicembre 2026.
-- Regole di impaginazione, uguali per convocazioni e verbali (aggiornate 20/12/2026): Times New Roman 12 ovunque, titolo grassetto 14 centrato, interlinea 1,15, testo giustificato, ordine del giorno numerato con rientro, margine superiore 3,9 cm: il logo non deve mai toccare il testo, su nessuna pagina.
+- Regole di impaginazione, uguali per convocazioni e verbali (aggiornate 20/12/2026): Calibri 12 ovunque, titolo grassetto 14 centrato, interlinea 1,15, testo giustificato, ordine del giorno numerato con rientro, margine superiore 3,9 cm e inferiore 3,2 cm (decisione 20/12/2026: carattere Calibri al posto del Times New Roman): il logo non deve mai toccare il testo, su nessuna pagina.
 - Piè di pagina: blu leggermente più chiaro (#545E9E). Funzione normalize_verbale() nello script per uniformare i verbali.
 
 REGOLE PER I VERBALI (decise da Marco il 20 dicembre 2026)

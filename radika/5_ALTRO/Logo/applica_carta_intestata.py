@@ -7,7 +7,7 @@ AR=os.path.join(D,'arco_filigrana.png')
 NAVY=RGBColor(28,36,112)
 def letterhead(d):
     s=d.sections[0]; h=s.header; h.is_linked_to_previous=False
-    s.top_margin=Cm(3.9); s.header_distance=Cm(1.0)
+    s.top_margin=Cm(3.9); s.header_distance=Cm(1.0); s.bottom_margin=Cm(3.2); s.footer_distance=Cm(1.0)
     ps=h.paragraphs
     for p in ps[1:]: p._p.getparent().remove(p._p)
     p=ps[0]
@@ -32,13 +32,13 @@ import re
 from docx.enum.text import WD_ALIGN_PARAGRAPH as _AL
 from docx.shared import Cm as _Cm
 def normalize_verbale(d,title_before=6):
-    """Stessi criteri delle convocazioni: Times New Roman 12, titolo 14 grassetto, interlinea 1,15."""
+    """Stessi criteri delle convocazioni: Calibri 12, titolo 14 grassetto, interlinea 1,15."""
     from docx.oxml.ns import qn
     body=d.element.body
     ps=d.paragraphs
     for i,p in enumerate(ps):
         for r in p.runs:
-            r.font.name='Times New Roman'; r._r.get_or_add_rPr().rFonts.set(qn('w:eastAsia'),'Times New Roman')
+            r.font.name='Calibri'; r._r.get_or_add_rPr().rFonts.set(qn('w:eastAsia'),'Calibri')
             r.font.size=Pt(14 if i==0 else 12)
         pf=p.paragraph_format; t=p.text.strip()
         if i==0:
