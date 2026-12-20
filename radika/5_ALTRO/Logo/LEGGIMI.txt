@@ -5,3 +5,4 @@ CARTA INTESTATA RADIKA (decisa il 20 dicembre 2026)
 - Font del testo: Times New Roman 12; titolo in grassetto 14.
 - Si applica a tutte le convocazioni, ai verbali e ai modelli, man mano che li modifichiamo.
 - applica_carta_intestata.py: funzione letterhead(documento) che mette logo, filigrana e piè di pagina blu.
+- Piè di pagina, email: fino al 12 febbraio 2026 solo radika.terminiimerese@gmail.com. Dai documenti del 13 febbraio 2026 in poi aggiungere la PEC associazioneradika@pec.it (attiva dal 13 febbraio 2026).
