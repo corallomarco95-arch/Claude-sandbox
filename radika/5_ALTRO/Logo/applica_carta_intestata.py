@@ -68,3 +68,29 @@ def normalize_verbale(d,title_before=6):
     # elimina paragrafi vuoti
     for p in d.paragraphs:
         if p.text=='' and not p.runs: p._p.getparent().remove(p._p)
+
+import copy
+from docx.text.paragraph import Paragraph
+def footer_pec(d):
+    fp=d.sections[0].footer.paragraphs
+    if any('pec.it' in p.text for p in fp): return
+    p2=fp[1]; r0=p2.runs[0]
+    for r in p2.runs[1:]: r._r.getparent().remove(r._r)
+    r0.text='Via Libertà 221 - 90018 – Termini Imerese (PA)'
+    n=copy.deepcopy(p2._p); p2._p.addnext(n)
+    q=Paragraph(n,p2._parent); q.runs[0].text='PEC: associazioneradika@pec.it – E-mail: radika.terminiimerese@gmail.com'
+def odg_dopo_verbalizza(d):
+    ps=d.paragraphs
+    if any(p.text.startswith('Il Presidente propone di discutere') for p in ps): return
+    head=[p for p in ps if p.text.strip()=='ORDINE DEL GIORNO:'][0]
+    items=[]; n=head._p.getnext()
+    while n is not None and re.match(r'^\d+\)',''.join(n.itertext())) and '\t' in ''.join(n.itertext()) or (n is not None and re.match(r'^\d+\)\s\s',''.join(n.itertext()))):
+        items.append(n); n=n.getnext()
+    intro_src=[p for p in ps if p.text.startswith('Sono presenti')][0]
+    i2=copy.deepcopy(intro_src._p)
+    anchor=[p for p in ps if 'verbalizza' in p.text][0]._p
+    anchor.addnext(i2); q=Paragraph(i2,intro_src._parent)
+    q.runs[0].text='Il Presidente propone di discutere il seguente ordine del giorno:'
+    for r in q.runs[1:]: r._r.getparent().remove(r._r)
+    prev=i2
+    for el in [head._p]+items: prev.addnext(el); prev=el
