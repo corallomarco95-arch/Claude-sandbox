@@ -8,3 +8,10 @@ CARTA INTESTATA RADIKA (decisa il 20 dicembre 2026)
 - Piè di pagina, email: fino al 12 febbraio 2026 solo la gmail (radika.terminiimerese@gmail.com). Dai documenti del 13 febbraio 2026 in poi scrivere ENTRAMBE: PEC associazioneradika@pec.it (attiva dal 13 febbraio 2026) e la gmail, una per riga. Decisione di Marco, 20 dicembre 2026.
 - Regole di impaginazione, uguali per convocazioni e verbali (aggiornate 20/12/2026): Times New Roman 12 ovunque, titolo grassetto 14 centrato, interlinea 1,15, testo giustificato, ordine del giorno numerato con rientro, margine superiore 3,9 cm: il logo non deve mai toccare il testo, su nessuna pagina.
 - Piè di pagina: blu leggermente più chiaro (#545E9E). Funzione normalize_verbale() nello script per uniformare i verbali.
+
+REGOLE PER I VERBALI (decise da Marco il 20 dicembre 2026)
+1. Impostazione del verbale 01 per tutti i verbali (titolo, numero, apertura, punti numerati in grassetto, chiusura, firme).
+2. Nei verbali dal 02 in poi l'ordine del giorno va subito dopo la frase "Presiede ...; verbalizza ...", con una breve frase che lo introduce; poi presenti, quorum e apertura della seduta.
+3. I punti rimasti aperti nel verbale precedente vengono riproposti sempre per primi nel verbale successivo.
+4. Punti simili: unificare e argomentare. Punti troppo brevi: argomentarli (senza inventare fatti).
+5. Prima di modificare un testo: mostrare a Marco la proposta; scrivere solo dopo il via.
