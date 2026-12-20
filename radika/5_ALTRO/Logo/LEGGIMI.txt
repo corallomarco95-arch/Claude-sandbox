@@ -1,0 +1,7 @@
+CARTA INTESTATA RADIKA (decisa il 20 dicembre 2026)
+- Logo in alto a destra, larghezza 3 cm, senza linea sotto.
+- Filigrana: arco del logo chiarissimo, in basso a destra, dietro il testo.
+- Colori: blu notte #1C2470 (tratti e piè di pagina), azzurro-viola #6F82FA (accenti).
+- Font del testo: Times New Roman 12; titolo in grassetto 14.
+- Si applica a tutte le convocazioni, ai verbali e ai modelli, man mano che li modifichiamo.
+- applica_carta_intestata.py: funzione letterhead(documento) che mette logo, filigrana e piè di pagina blu.
